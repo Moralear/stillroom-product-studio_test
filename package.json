@@ -1,0 +1,7 @@
+{
+  "name": "stillroom-product-studio",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node dev.mjs" },
+  "engines": { "node": "24.x" }
+}

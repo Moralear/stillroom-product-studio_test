@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fbfaf8">
+  <meta name="description" content="Stillroom 商品图工作室将一张商品照片转换成商品展示图和人物互动场景图。了解可选比例、生成步骤与图片下载方式。">
+  <title>Stillroom · 商品图工作室介绍</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead">
+    <a class="brand" href="#main" aria-label="Stillroom 首页"><img src="./assets/mark.svg" width="31" height="31" alt="">Stillroom</a>
+    <nav aria-label="主导航"><a href="#scenes">场景参考</a><a href="#process">使用流程</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">商品图工作室</p>
+        <h1 id="title">用一张商品照，<br>生成一组<span>场景图。</span></h1>
+        <p class="intro">上传商品照片，选好比例和场景。用一句话描述想要的光线、背景或使用动作，让商品出现在下一张画面里。</p>
+        <a class="launch" href="https://stillroom-product-studio.vercel.app/">打开工作室</a>
+      </div>
+      <figure class="hero-photo">
+        <div class="photo perfume" role="img" aria-label="紫色香水瓶置于同色展台，侧光勾勒出玻璃轮廓"></div>
+        <figcaption>极简棚拍 <span>风格参考</span></figcaption>
+      </figure>
+    </section>
+    <section class="scene-section" id="scenes" aria-labelledby="scene-heading">
+      <header class="section-head"><h2 id="scene-heading">两种拍摄场景</h2><p>可以单选一种，也可以在一次生成中搭配使用。</p></header>
+      <div class="scene-grid">
+        <figure><div class="photo lamp" role="img" aria-label="橙色蘑菇台灯置于木质边桌，背景有窗光投影"></div>
+          <figcaption><h3>纯商品展示</h3><p>用背景、光影和陈列突出商品本身，适合展示外观与材质。</p></figcaption>
+        </figure>
+        <figure><div class="photo headphones" role="img" aria-label="一只手拿起银色头戴耳机，背景为鼠尾草绿"></div>
+          <figcaption><h3>人物互动</h3><p>让商品进入使用动作，展示握持方式、佩戴效果或人与商品的尺度关系。</p></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="process" id="process" aria-labelledby="process-heading">
+      <h2 id="process-heading">从上传到下载</h2>
+      <ol>
+        <li><h3>上传商品照</h3><p>支持手机照片和 HEIC。浏览器在上传前把图片控制在 3 MB 以内。</p></li>
+        <li><h3>选择画面规格</h3><p>可选七种比例，每次生成 1 至 4 张，默认 2 张。也可以直接在对话框里补充画面描述。</p></li>
+        <li><h3>查看进度，下载成图</h3><p>对话中会显示当前执行步骤。生成通常需要一两分钟，完成后可在图片墙逐张下载。</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer><span class="wordmark">Stillroom</span><a href="https://stillroom-product-studio.vercel.app/">进入商品图工作室</a></footer>
+</body>
+</html>
